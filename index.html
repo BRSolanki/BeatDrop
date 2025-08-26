@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeatDrop - DJ, Live Events & Sound Rentals</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style type="text/tailwindcss">
+        @layer base {
+            html {
+                font-family: 'Poppins', sans-serif;
+            }
+        }
+        @layer utilities {
+            .text-glow {
+                text-shadow: 0 0 8px rgba(139, 92, 246, 0.8), 0 0 20px rgba(59, 130, 246, 0.6);
+            }
+            .btn-neon {
+                @apply relative inline-flex items-center justify-center px-8 py-3 text-lg font-bold text-white transition-all duration-200 bg-gray-900 border-2 border-transparent rounded-full;
+                box-shadow: 0 0 5px #4f46e5, 0 0 10px #4f46e5, 0 0 15px #4f46e5;
+            }
+            .btn-neon:hover {
+                box-shadow: 0 0 10px #8b5cf6, 0 0 20px #8b5cf6, 0 0 30px #8b5cf6;
+                transform: scale(1.05);
+            }
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'neon-blue': '#3b82f6',
+                        'neon-purple': '#8b5cf6',
+                        'dark-bg': '#0a0a0a',
+                        'dark-card': '#111111',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark-bg text-gray-300">
+
+    <header id="header" class="bg-black/80 backdrop-blur-sm fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="text-3xl font-bold text-white text-glow">BeatDrop</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#services" class="hover:text-neon-blue transition">Services</a>
+                <a href="#about" class="hover:text-neon-blue transition">About</a>
+                <a href="#gallery" class="hover:text-neon-blue transition">Gallery</a>
+                <a href="#testimonials" class="hover:text-neon-blue transition">Testimonials</a>
+                <a href="#faq" class="hover:text-neon-blue transition">FAQ</a>
+                <a href="#contact" class="hover:text-neon-blue transition">Contact</a>
+                <a href="#booking" class="bg-neon-blue hover:bg-neon-purple text-white font-bold py-2 px-6 rounded-full transition duration-300">Book Now</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-black/90">
+            <a href="#services" class="mobile-link block text-center py-3 hover:bg-gray-800">Services</a>
+            <a href="#about" class="mobile-link block text-center py-3 hover:bg-gray-800">About</a>
+            <a href="#gallery" class="mobile-link block text-center py-3 hover:bg-gray-800">Gallery</a>
+            <a href="#testimonials" class="mobile-link block text-center py-3 hover:bg-gray-800">Testimonials</a>
+            <a href="#faq" class="mobile-link block text-center py-3 hover:bg-gray-800">FAQ</a>
+            <a href="#contact" class="mobile-link block text-center py-3 hover:bg-gray-800">Contact</a>
+            <a href="#booking" class="mobile-link block text-center py-4 bg-neon-blue text-white font-bold">Book Now</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="min-h-screen flex items-center justify-center bg-cover bg-center bg-fixed" style="background-image: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=2070&auto=format&fit=crop');">
+            <div class="absolute inset-0 bg-black/70"></div>
+            <div class="relative text-center text-white z-10 px-4">
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold mb-4 text-glow animate-pulse">Book Your Beat</h1>
+                <p class="text-2xl md:text-4xl font-light mb-8">Light Up the Night</p>
+                <a href="#booking" class="btn-neon">Book Now <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+        </section>
+
+        <section id="services" class="py-20 bg-dark-bg">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold mb-2 text-white">Our Services</h2>
+                <p class="text-gray-400 mb-12">Everything you need for an unforgettable event.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-dark-card p-8 rounded-xl shadow-2xl transform hover:scale-105 transition-transform duration-300 border border-gray-800 hover:border-neon-blue">
+                        <i class="fas fa-compact-disc text-5xl text-neon-blue mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-2 text-white">DJ Booking</h3>
+                        <p class="text-gray-400">Top-tier DJs for weddings, corporate events, and private parties.</p>
+                    </div>
+                    <div class="bg-dark-card p-8 rounded-xl shadow-2xl transform hover:scale-105 transition-transform duration-300 border border-gray-800 hover:border-neon-purple">
+                        <i class="fas fa-microphone-alt text-5xl text-neon-purple mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-2 text-white">Live Program Booking</h3>
+                        <p class="text-gray-400">Book live bands, singers, and performers for your event.</p>
+                    </div>
+                    <div class="bg-dark-card p-8 rounded-xl shadow-2xl transform hover:scale-105 transition-transform duration-300 border border-gray-800 hover:border-neon-blue">
+                        <i class="fas fa-lightbulb text-5xl text-neon-blue mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-2 text-white">Sound & Lighting Rental</h3>
+                        <p class="text-gray-400">Professional-grade sound systems and lighting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-cover bg-center" style="background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?q=80&w=2070&auto=format&fit=crop');">
+            <div class="container mx-auto px-6 text-center text-white">
+                <h2 class="text-3xl font-bold mb-4">New Year's Eve Bash</h2>
+                <div id="countdown" class="flex justify-center space-x-4 md:space-x-8 text-3xl md:text-5xl font-bold">
+                    <div><span id="days">00</span><p class="text-sm font-normal">Days</p></div>
+                    <div><span id="hours">00</span><p class="text-sm font-normal">Hours</p></div>
+                    <div><span id="minutes">00</span><p class="text-sm font-normal">Minutes</p></div>
+                    <div><span id="seconds">00</span><p class="text-sm font-normal">Seconds</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 bg-dark-bg">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1974&auto=format&fit=crop" alt="DJ Team in action" class="rounded-lg shadow-2xl w-full">
+                </div>
+                <div>
+                    <h2 class="text-4xl font-bold mb-4 text-white">About BeatDrop</h2>
+                    <p class="text-gray-400 mb-6">With over a decade of experience, BeatDrop was founded to make every event legendary. Our team of professional DJs and technicians are passionate about music, energy, and creating moments you'll never forget.</p>
+                    <div class="flex flex-wrap justify-start gap-8 text-center">
+                        <div>
+                            <span class="counter text-4xl font-bold text-neon-blue" data-target="10">0</span>
+                            <p class="text-gray-500">Years of Experience</p>
+                        </div>
+                        <div>
+                            <span class="counter text-4xl font-bold text-neon-purple" data-target="1500">0</span>
+                            <p class="text-gray-500">Events Completed</p>
+                        </div>
+                        <div>
+                            <span class="counter text-4xl font-bold text-neon-blue" data-target="99">0</span><span class="text-4xl font-bold text-neon-blue">%</span>
+                            <p class="text-gray-500">Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-20 bg-dark-card">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold mb-12 text-white">Event Gallery</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <a href="https://images.unsplash.com/photo-1541532713592-79a0317b6b77?q=80&w=1974&auto=format&fit=crop" class="gallery-item group"><img src="https://images.unsplash.com/photo-1541532713592-79a0317b6b77?q=80&w=1974&auto=format&fit=crop" class="rounded-lg shadow-lg transform group-hover:scale-105 transition-transform duration-300 w-full h-full object-cover"></a>
+                    <a href="https://images.unsplash.com/photo-1505236858219-8359eb29e329?q=80&w=2162&auto=format&fit=crop" class="gallery-item group"><img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?q=80&w=2162&auto=format&fit=crop" class="rounded-lg shadow-lg transform group-hover:scale-105 transition-transform duration-300 w-full h-full object-cover"></a>
+                    <a href="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=2070&auto=format&fit=crop" class="gallery-item group"><img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=2070&auto=format&fit=crop" class="rounded-lg shadow-lg transform group-hover:scale-105 transition-transform duration-300 w-full h-full object-cover"></a>
+                    <a href="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=2070&auto=format&fit=crop" class="gallery-item group"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=2070&auto=format&fit=crop" class="rounded-lg shadow-lg transform group-hover:scale-105 transition-transform duration-300 w-full h-full object-cover"></a>
+                </div>
+            </div>
+        </section>
+
+        <div id="lightbox" class="fixed inset-0 bg-black/90 hidden items-center justify-center z-50 p-4">
+            <button id="lightbox-close" class="absolute top-4 right-4 text-white text-3xl">×</button>
+            <img id="lightbox-img" src="" class="max-w-full max-h-full rounded-lg">
+        </div>
+
+        <section id="testimonials" class="py-20 bg-dark-bg">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold mb-12 text-white">What Our Clients Say</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-dark-card p-6 rounded-lg shadow-lg border border-gray-800">
+                        <div class="text-yellow-400 mb-4 text-lg"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-gray-400 mb-4">"BeatDrop made our wedding unforgettable! The DJ was fantastic, and the lighting transformed the venue. Absolutely seamless experience!"</p>
+                        <p class="font-bold text-white">- Priya Sharma</p>
+                        <p class="text-sm text-gray-500">Mumbai</p>
+                    </div>
+                    <div class="bg-dark-card p-6 rounded-lg shadow-lg border border-gray-800">
+                        <div class="text-yellow-400 mb-4 text-lg"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-gray-400 mb-4">"We booked them for a corporate event, and they were incredibly professional. The sound quality was crisp, and the music selection was perfect."</p>
+                        <p class="font-bold text-white">- Rohan Mehta</p>
+                        <p class="text-sm text-gray-500">Bangalore</p>
+                    </div>
+                    <div class="bg-dark-card p-6 rounded-lg shadow-lg border border-gray-800">
+                        <div class="text-yellow-400 mb-4 text-lg"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-gray-400 mb-4">"The sound and lighting rental was top-notch. Our college fest looked and sounded amazing thanks to their high-quality equipment."</p>
+                        <p class="font-bold text-white">- Anjali Singh</p>
+                        <p class="text-sm text-gray-500">Delhi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="py-20 bg-dark-bg">
+            <div class="container mx-auto px-6">
+                <div class="max-w-3xl mx-auto text-center">
+                    <h2 class="text-4xl font-bold mb-4 text-white">Book Your Event</h2>
+                    <p class="text-gray-400 mb-8">Fill out the form below and we'll get back to you within 24 hours.</p>
+                </div>
+                <form id="booking-form" class="max-w-3xl mx-auto bg-dark-card p-8 rounded-lg shadow-lg border border-gray-800">
+                    <div id="form-success" class="hidden bg-green-500 text-white p-4 rounded-md mb-6">Your booking request has been sent successfully!</div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <input type="text" placeholder="Your Name" name="name" class="w-full bg-gray-800 text-white p-3 rounded-md border border-gray-700 focus:outline-none focus:ring-2 focus:ring-neon-blue" required>
+                        <input type="email" placeholder="Your Email" name="email" class="w-full bg-gray-800 text-white p-3 rounded-md border border-gray-700 focus:outline-none focus:ring-2 focus:ring-neon-blue" required>
+                        <input type="tel" placeholder="Phone Number" name="phone" class="w-full bg-gray-800 text-white p-3 rounded-md border border-gray-700 focus:outline-none focus:ring-2 focus:ring-neon-blue" required>
+                        <input type="date" name="date" class="w-full bg-gray-800 text-white p-3 rounded-md border border-gray-700 focus:outline-none focus:ring-2 focus:ring-neon-blue" required style="color-scheme: dark;">
+                    </div>
+                    <input type="text" placeholder="Event Location (City, Venue)" name="location" class="w-full bg-gray-800 text-white p-3 rounded-md border border-gray-700 focus:outline-none focus:ring-2 focus:ring-neon-blue mb-6" required>
+                    <select name="service" class="w-full bg-gray-800 text-white p-3 rounded-md border border-gray-700 focus:outline-none focus:ring-2 focus:ring-neon-blue mb-6" required>
+                        <option value="">Select a Service</option>
+                        <option value="dj">DJ Booking</option>
+                        <option value="live">Live Program</option>
+                        <option value="rental">Sound/Lighting Rental</option>
+                        <option value="full">Full Package (DJ + Sound/Lighting)</option>
+                    </select>
+                    <textarea placeholder="Extra Requirements (e.g., music genre, specific equipment)" name="message" rows="4" class="w-full bg-gray-800 text-white p-3 rounded-md border border-gray-700 focus:outline-none focus:ring-2 focus:ring-neon-blue mb-6"></textarea>
+                    <div class="text-center"><button type="submit" class="bg-neon-purple hover:bg-neon-blue text-white font-bold py-3 px-12 rounded-full transition duration-300 transform hover:scale-105">Send Request</button></div>
+                </form>
+            </div>
+        </section>
+
+        <section id="faq" class="py-20 bg-dark-card">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <h2 class="text-4xl font-bold text-center mb-12 text-white">Frequently Asked Questions</h2>
+                <div class="space-y-4">
+                    <div class="bg-gray-800/50 rounded-lg">
+                        <button class="faq-question w-full text-left p-6 flex justify-between items-center"><span class="text-lg font-semibold text-white">What types of events do you cover?</span><i class="fas fa-chevron-down transition-transform"></i></button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-500"><p class="p-6 pt-0 text-gray-400">We cover a wide range of events including weddings, sangeets, corporate functions, birthday parties, college fests, club nights, and private parties. Our services are scalable for any size of gathering.</p></div>
+                    </div>
+                    <div class="bg-gray-800/50 rounded-lg">
+                        <button class="faq-question w-full text-left p-6 flex justify-between items-center"><span class="text-lg font-semibold text-white">How far in advance should I book?</span><i class="fas fa-chevron-down transition-transform"></i></button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-500"><p class="p-6 pt-0 text-gray-400">We recommend booking at least 2-3 months in advance, especially for popular dates during wedding season or holidays. However, don't hesitate to reach out for last-minute availability!</p></div>
+                    </div>
+                    <div class="bg-gray-800/50 rounded-lg">
+                        <button class="faq-question w-full text-left p-6 flex justify-between items-center"><span class="text-lg font-semibold text-white">Can I request specific songs or genres?</span><i class="fas fa-chevron-down transition-transform"></i></button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-500"><p class="p-6 pt-0 text-gray-400">Absolutely! We love getting your input. You can share a list of your favorite Bollywood, Punjabi, and English tracks. Our DJs are experts at reading the crowd while incorporating your personal favorites.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20 bg-dark-bg">
+            <div class="container mx-auto px-6">
+                 <h2 class="text-4xl font-bold text-center mb-12 text-white">Get In Touch</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div><iframe src="http://googleusercontent.com/maps.google.com/3" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="rounded-lg filter grayscale invert contrast-125"></iframe></div>
+                    <div class="flex flex-col justify-center">
+                        <p class="text-lg mb-4 text-gray-400">Have a question? Drop us a line. We are here to help you plan the perfect event.</p>
+                        <p class="flex items-center mb-3"><i class="fas fa-map-marker-alt text-neon-blue w-6"></i> 123 Music Lane, Juhu, Mumbai</p>
+                        <p class="flex items-center mb-3"><i class="fas fa-phone text-neon-blue w-6"></i> +91 98765 43210</p>
+                        <p class="flex items-center mb-6"><i class="fas fa-envelope text-neon-blue w-6"></i> contact@beatdrop.com</p>
+                        <div class="flex space-x-6">
+                            <a href="#" class="text-2xl hover:text-neon-purple transition"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-2xl hover:text-neon-purple transition"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="text-2xl hover:text-neon-purple transition"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="text-2xl hover:text-neon-purple transition"><i class="fab fa-tiktok"></i></a>
+                            <a href="#" class="text-2xl hover:text-neon-purple transition"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col items-center gap-4">
+        <a href="https://wa.me/919876543210" target="_blank" class="bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg transform hover:scale-110 transition-transform"><i class="fab fa-whatsapp text-3xl"></i></a>
+        <a href="#booking" class="bg-neon-purple text-white w-16 h-16 rounded-full flex items-center justify-center shadow-lg transform hover:scale-110 transition-transform font-bold text-sm text-center">Quick<br>Book</a>
+    </div>
+
+    <footer class="bg-black py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div><h3 class="text-2xl font-bold text-white mb-4 text-glow">BeatDrop</h3><p class="text-gray-500">Your ultimate partner for unforgettable events.</p></div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-neon-blue">About Us</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-neon-blue">Services</a></li>
+                        <li><a href="#gallery" class="text-gray-400 hover:text-neon-blue">Gallery</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-neon-blue">Testimonials</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-neon-blue">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-neon-purple text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-neon-purple text-xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-neon-purple text-xl"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Newsletter</h4>
+                    <p class="text-gray-500 mb-2">Get updates on our latest events.</p>
+                    <form class="flex"><input type="email" placeholder="Your Email" class="w-full bg-gray-800 text-white py-2 px-3 rounded-l-md focus:outline-none"><button class="bg-neon-blue text-white p-2 rounded-r-md"><i class="fas fa-paper-plane"></i></button></form>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-6 text-center text-gray-500"><p>© 2025 BeatDrop. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu on link click
+    document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+    });
+
+    // Countdown Timer
+    const countdownDate = new Date("Dec 31, 2025 23:59:59").getTime();
+    const countdownElement = document.getElementById('countdown');
+    if (countdownElement) {
+        const interval = setInterval(() => {
+            const now = new Date().getTime();
+            const distance = countdownDate - now;
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('days').innerText = String(days).padStart(2, '0');
+            document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+            document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+
+            if (distance < 0) {
+                clearInterval(interval);
+                countdownElement.innerHTML = "<div class='text-2xl'>The Event is ON!</div>";
+            }
+        }, 1000);
+    }
+    
+    // Animated Counters
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const counter = entry.target;
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = Math.ceil(target / 100);
+                    if (count < target) {
+                        counter.innerText = count + inc;
+                        setTimeout(updateCount, 20);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+                observer.unobserve(counter);
+            }
+        });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.counter').forEach(counter => observer.observe(counter));
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-question').forEach(button => {
+        button.addEventListener('click', () => {
+            const answer = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            if (answer.style.maxHeight) {
+                answer.style.maxHeight = null;
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            } 
+        });
+    });
+
+    // Gallery Lightbox
+    const lightbox = document.getElementById('lightbox');
+    if (lightbox) {
+        const lightboxImg = document.getElementById('lightbox-img');
+        const closeLightbox = () => lightbox.classList.add('hidden');
+
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', e => {
+                e.preventDefault();
+                lightboxImg.src = item.href;
+                lightbox.classList.remove('hidden');
+            });
+        });
+        document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    }
+
+    // Booking Form Submission
+    const bookingForm = document.getElementById('booking-form');
+    if (bookingForm) {
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const formSuccessMessage = document.getElementById('form-success');
+            formSuccessMessage.classList.remove('hidden');
+            bookingForm.reset();
+            setTimeout(() => { formSuccessMessage.classList.add('hidden'); }, 5000);
+        });
+    }
+});
+</script>
+
+</body>
+</html>
